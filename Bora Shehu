@@ -1,0 +1,33 @@
+def display_menu():
+    print("1. Products")
+    print("2. Add product")
+    print("3. Delete product")
+    print("4. Set Discount for product")
+    print("0. Exit")
+
+
+def get_menu_option():
+    option = input("choose")
+    try:
+        option = int(option)
+        return option
+    except:
+        return -1
+option = -1
+while option != 0:
+    display_menu()
+    option = get_menu_option()
+    if option == 1:
+        print("Product catalog")
+    elif option == 2:
+        print("Adding product")
+    elif option == 3:
+        print("deleting product")
+    elif option == 4:
+        print("Setting discount for product")
+    elif option == -1:
+        print("give number")
+    elif option == 0:
+        print("Bye!")
+    else:
+        print("Invalid option")
